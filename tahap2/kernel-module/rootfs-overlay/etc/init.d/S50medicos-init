@@ -1,0 +1,14 @@
+#!/bin/sh
+case "$1" in
+  start)
+    echo "Memuat layanan MedicOS Mini (Token: Kelompok3-IK25C-003)..."
+    [ -x /usr/sbin/dropbear ] && dropbear -R
+    ;;
+  stop)
+    killall dropbear 2>/dev/null || true
+    ;;
+  *)
+    echo "Usage: $0 {start|stop}"
+    exit 1
+    ;;
+esac
