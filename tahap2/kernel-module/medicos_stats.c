@@ -51,3 +51,5 @@ module_exit(medicos_exit);
 MODULE_LICENSE("GPL");
 MODULE_AUTHOR("Kelompok 3 - IK25C - MedicOS");
 MODULE_DESCRIPTION("Modul Kernel Diagnostik Sistem di /proc");
+
+// modul kernel medicos_stats
